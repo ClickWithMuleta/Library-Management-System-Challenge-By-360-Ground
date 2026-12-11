@@ -1,107 +1,162 @@
- # Library Management System
 
-## Overview
-This is a simple Library Management System developed using the Frappe framework. The system allows libraries to manage books, members, and loans efficiently with an intuitive user interface and custom REST API.
+# 📚 Library Management System
 
-## Core Features
-### Book Management
-- Create, read, update, and delete (CRUD) operations for books.
+A web-based **Library Management System** built with the [Frappe Framework](https://frappeframework.com/), designed to simplify library operations through efficient book management, membership management, loan tracking, and custom REST API integration.
 
-### Membership Management
-- CRUD operations for members.
+The application provides an intuitive user interface that enables administrators to manage library resources and monitor book availability efficiently.
 
-### Loan Management
-- Track book loans.
-- Check book availability before loaning.
+## 🚀 Key Features
 
-### Reports
-- Generate reports for all currently loaned books.
-### Custom API Development
-- REST API for interacting with the system externally.
-- Supports adding, retrieving, updating, and deleting books and members.
-- Includes authentication for secure access.
+### 📖 Book Management
+- Create, view, update, and delete (CRUD) book records.
+- Manage book information and availability.
+- View detailed information about individual books.
 
-### User Interface
-- User login interface with email/username and password authentication.
-- Dashboard for displaying available books.
-- Book details view.
+### 👥 Membership Management
+- Register and manage library members.
+- Perform CRUD operations on member records.
+- Maintain organized member information.
 
-## Setup Instructions
+### 🔄 Loan Management
+- Track books borrowed by library members.
+- Verify book availability before processing loans.
+- Monitor currently loaned books.
+
+### 📊 Reporting
+- Generate reports of currently loaned books.
+- Monitor borrowing activities and book availability.
+
+### 🔌 Custom REST API
+- Custom REST API endpoints for external integrations.
+- Support for creating, retrieving, updating, and deleting books and members.
+- Authentication-enabled API access for secure communication.
+
+### 🖥️ User Interface
+- Secure login interface with username/email and password authentication.
+- Dashboard displaying available books.
+- Dedicated book details page.
+- User-friendly interface for managing library operations.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Backend development |
+| Frappe Framework | Application framework |
+| MariaDB | Database management |
+| Redis | Caching and background job management |
+| Node.js & npm | Frontend dependencies |
+| REST API | External system integration |
+
+## ⚙️ Installation & Setup
+
+Follow these steps to set up the project in a local development environment.
+
 ### Prerequisites
-Ensure you have the following installed:
-- Python (3.10+ recommended)
+
+Ensure the following tools are installed:
+
+- Python 3.10+
 - Node.js and npm
 - Redis
 - MariaDB
 - wkhtmltopdf
+- Frappe Bench
 
-### Installation Steps
-1. **Install Frappe Bench**
-   ```sh
-   pip install frappe-bench
-   ```
+### 1. Install Frappe Bench
 
-2. **Initialize a Bench and Create a Site**
-   ```sh
-   bench init lms-bench
-   ```
-   ```sh
-     cd lms-bench
-   ```
-   ```sh
-   bench new-site lms.localhost
-   ```
-
-4. **Get the Custom Library Management App**
-   ```sh
-   cd apps
-   ```
-
-      ```sh
-        git clone https://github.com/ClickWithMuleta/Library_Management_System_Challenge-360-Ground-.git
-
-      ```
-
- 
- ```
-   cd ..
+```bash
+pip install frappe-bench
 ```
 
-```sh
-   bench get-app library_management_system
+### 2. Initialize a New Bench
+
+```bash
+bench init lms-bench
+cd lms-bench
 ```
-   ```sh
-   bench --site lms.localhost install-app library_management_system
-   ```
 
-4. **Run the Development Server**
-   ```sh
-   bench start
-   ```
+### 3. Create a New Site
 
-5. **Access the Application**
-   Open a browser and go to: `http://lms.localhost:8000`
-   in my case on port: 8001
+```bash
+bench new-site lms.localhost
+```
 
+### 4. Clone the Library Management System Repository
 
-**Login Page**
+Navigate to the apps directory:
 
+```bash
+cd apps
+```
 
-![Image](https://github.com/user-attachments/assets/51320a8c-126e-4f79-b191-81f6583b5509)
+Clone the repository:
 
- **Library Books (CRUD)**
-  ![Image](https://github.com/user-attachments/assets/01047376-e424-44ca-a2ad-adc1c46ffced)
+```bash
+git clone https://github.com/ClickWithMuleta/Library-Management-System-Challenge-By-360-Ground.git
+```
 
-   **Update Book**
-   
-   ![Image](https://github.com/user-attachments/assets/6af2b2d1-9d50-4aa7-84c7-4344c6d776b3)
-   
-   ***Usage**
+Return to the bench directory:
 
-Login Credentials
+```bash
+cd ..
+```
 
-Admin: Administrator
+### 5. Install the Application
 
-Password: mswh
+```bash
+bench get-app library_management_system
+```
 
+Install the application on your site:
 
+```bash
+bench --site lms.localhost install-app library_management_system
+```
+
+### 6. Start the Development Server
+
+```bash
+bench start
+```
+
+### 7. Access the Application
+
+Open your browser and navigate to:
+
+```text
+http://lms.localhost:8000
+```
+
+**Note:** Depending on your local configuration, the application may run on a different port (for example, `8001`).
+
+## 📸 Application Screenshots
+
+### 1. Login Page
+
+The login interface provides authenticated access to the Library Management System.
+
+![Login Page](https://github.com/user-attachments/assets/51320a8c-126e-4f79-b191-81f6583b5509)
+
+### 2. Library Books Management
+
+View and manage library books through the book management interface, including CRUD operations.
+
+![Library Books Management](https://github.com/user-attachments/assets/01047376-e424-44ca-a2ad-adc1c46ffced)
+
+### 3. Update Book Information
+
+Modify existing book records and keep library information up to date.
+
+![Update Book](https://github.com/user-attachments/assets/6af2b2d1-9d50-4aa7-84c7-4344c6d776b3)
+
+## 🔐 Demo Login Credentials
+
+Use the following credentials to access the application:
+
+| Field | Credentials |
+|---|---|
+| Username | `Administrator` |
+| Password | `mswh` |
+
+⭐ If you find this project useful, consider giving the repository a star!
